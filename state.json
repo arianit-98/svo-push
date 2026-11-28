@@ -227,7 +227,8 @@
     "halbzeit|herren|aDRhfDkzOTA0NTE": true,
     "herren2|h1|aDRhfDk0NTAzMzY|2026-11-28T20:00:00.000+01:00|Stadionhalle, Ludwigsburger Straße 70, D-71696 Möglingen|away": true,
     "result|herren|aDRhfDkzOTA0NTE": true,
-    "live|herren2|aDRhfDk0NTAzMzY": true
+    "live|herren2|aDRhfDk0NTAzMzY": true,
+    "halbzeit|herren2|aDRhfDk0NTAzMzY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1080,7 +1081,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-11-28T20:30:46.891+01:00",
+    "lastRun": "2026-11-28T20:45:34.981+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1100,8 +1101,8 @@
       "ende": true
     },
     "aDRhfDk0NTAzMzY": {
-      "stand": "12:16",
-      "at": "2026-11-28T20:33:57.193+01:00"
+      "stand": "14:17",
+      "at": "2026-11-28T20:48:45.807+01:00"
     }
   }
 }
