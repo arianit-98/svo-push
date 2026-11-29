@@ -229,7 +229,8 @@
     "result|herren|aDRhfDkzOTA0NTE": true,
     "live|herren2|aDRhfDk0NTAzMzY": true,
     "halbzeit|herren2|aDRhfDk0NTAzMzY": true,
-    "result|herren2|aDRhfDk0NTAzMzY": true
+    "result|herren2|aDRhfDk0NTAzMzY": true,
+    "e2jugend|h1|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTExLTI5|2026-11-29T11:00:00.000+01:00|Nibelungen-Halle, Theodor-Heuss-Ring 21, D-74731 Walldürn|tag": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1082,7 +1083,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-11-29T09:25:32.482+01:00",
+    "lastRun": "2026-11-29T10:00:52.743+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
