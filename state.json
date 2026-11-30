@@ -231,7 +231,8 @@
     "halbzeit|herren2|aDRhfDk0NTAzMzY": true,
     "result|herren2|aDRhfDk0NTAzMzY": true,
     "e2jugend|h1|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTExLTI5|2026-11-29T11:00:00.000+01:00|Nibelungen-Halle, Theodor-Heuss-Ring 21, D-74731 Walldürn|tag": true,
-    "result-tag|e2jugend|2026-11-29": true
+    "result-tag|e2jugend|2026-11-29": true,
+    "herren|d4|aDRhfDkzOTA0ODE|2026-12-04T20:30:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1084,7 +1085,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-11-30T19:30:47.103+01:00",
+    "lastRun": "2026-11-30T20:30:49.137+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
