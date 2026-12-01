@@ -35,7 +35,7 @@ if (art === "live_stand" || art === "live_ende") {
       kind: art, team: "svo_test", teamLabel: "Test", eventKey: "test",
       heim: "SV Obrigheim", gast: "HSG Hohenlohe", heimTore, gastTore,
       ticker: "https://spo.handball4all.de/service/ticker.html?appid=test&token=test",
-      deeplink: deeplink || "https://svohandball.de/de/app/herren.php",
+      deeplink: deeplink || "https://svohandball.de/de/mannschaften/1-mannschaft/#spielplan-herren",
     },
     android: { priority: "high", ttl: 10 * 60 * 1000 },
   });
