@@ -233,7 +233,8 @@
     "e2jugend|h1|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTExLTI5|2026-11-29T11:00:00.000+01:00|Nibelungen-Halle, Theodor-Heuss-Ring 21, D-74731 Walldürn|tag": true,
     "result-tag|e2jugend|2026-11-29": true,
     "herren|d4|aDRhfDkzOTA0ODE|2026-12-04T20:30:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
-    "b1|d4|aDRhfDk1OTA5NjE|2026-12-05T16:15:00.000+01:00|Schenkenseehalle 1, Schenkenseestraße, D-74523 Schwäbisch Hall|away": true
+    "b1|d4|aDRhfDk1OTA5NjE|2026-12-05T16:15:00.000+01:00|Schenkenseehalle 1, Schenkenseestraße, D-74523 Schwäbisch Hall|away": true,
+    "e1jugend|d4|aDRhLXRhZ3xlMWp1Z2VuZHwyMDI2LTEyLTA2|2026-12-06T13:00:00.000+01:00|Mehrzweckhalle, Hermann-Helber-Straße 7, D-71720 Oberstenfeld-Gronau|tag": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1086,7 +1087,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-02T10:15:38.322+01:00",
+    "lastRun": "2026-12-02T13:00:58.053+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {}
