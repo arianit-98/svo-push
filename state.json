@@ -247,7 +247,8 @@
     "d2jugend|d1|aDRhfDk2Mzg4NTY|2026-12-06T13:10:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
     "d1jugend|d1|aDRhfDk1OTk4NjE|2026-12-06T14:35:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
     "b1|h1|aDRhfDk1OTA5NjE|2026-12-05T16:15:00.000+01:00|Schenkenseehalle 1, Schenkenseestraße, D-74523 Schwäbisch Hall|away": true,
-    "live|b1|aDRhfDk1OTA5NjE": true
+    "live|b1|aDRhfDk1OTA5NjE": true,
+    "halbzeit|b1|aDRhfDk1OTA5NjE": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1100,7 +1101,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-05T16:50:35.411+01:00",
+    "lastRun": "2026-12-05T17:00:52.287+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1111,7 +1112,7 @@
     },
     "aDRhfDk1OTA5NjE": {
       "stand": "15:11",
-      "at": "2026-12-05T16:50:35.411+01:00"
+      "at": "2026-12-05T17:00:52.287+01:00"
     }
   }
 }
