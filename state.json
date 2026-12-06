@@ -258,7 +258,8 @@
     "result|d2jugend|aDRhfDk2Mzg4NTY": true,
     "live|d1jugend|aDRhfDk1OTk4NjE": true,
     "halbzeit|d1jugend|aDRhfDk1OTk4NjE": true,
-    "result|d1jugend|aDRhfDk1OTk4NjE": true
+    "result|d1jugend|aDRhfDk1OTk4NjE": true,
+    "result-tag|e1jugend|2026-12-06": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1111,7 +1112,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-06T15:35:36.119+01:00",
+    "lastRun": "2026-12-06T16:40:37.187+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
