@@ -253,7 +253,8 @@
     "e1jugend|h1|aDRhLXRhZ3xlMWp1Z2VuZHwyMDI2LTEyLTA2|2026-12-06T13:00:00.000+01:00|Mehrzweckhalle, Hermann-Helber-Straße 7, D-71720 Oberstenfeld-Gronau|tag": true,
     "d2jugend|h1|aDRhfDk2Mzg4NTY|2026-12-06T13:10:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
     "live|d2jugend|aDRhfDk2Mzg4NTY": true,
-    "d1jugend|h1|aDRhfDk1OTk4NjE|2026-12-06T14:35:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true
+    "d1jugend|h1|aDRhfDk1OTk4NjE|2026-12-06T14:35:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
+    "halbzeit|d2jugend|aDRhfDk2Mzg4NTY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1106,7 +1107,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-06T13:55:35.534+01:00",
+    "lastRun": "2026-12-06T14:00:53.406+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1121,8 +1122,8 @@
       "ende": true
     },
     "aDRhfDk2Mzg4NTY": {
-      "stand": "20:26",
-      "at": "2026-12-06T13:58:48.988+01:00"
+      "stand": "22:29",
+      "at": "2026-12-06T14:02:03.004+01:00"
     }
   }
 }
