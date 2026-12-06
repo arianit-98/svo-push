@@ -254,7 +254,8 @@
     "d2jugend|h1|aDRhfDk2Mzg4NTY|2026-12-06T13:10:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
     "live|d2jugend|aDRhfDk2Mzg4NTY": true,
     "d1jugend|h1|aDRhfDk1OTk4NjE|2026-12-06T14:35:00.000+01:00|Neckarhalle, Am Park 8, D-74847 Obrigheim|home": true,
-    "halbzeit|d2jugend|aDRhfDk2Mzg4NTY": true
+    "halbzeit|d2jugend|aDRhfDk2Mzg4NTY": true,
+    "result|d2jugend|aDRhfDk2Mzg4NTY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1107,7 +1108,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-06T14:00:53.406+01:00",
+    "lastRun": "2026-12-06T14:05:33.747+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1123,7 +1124,8 @@
     },
     "aDRhfDk2Mzg4NTY": {
       "stand": "22:29",
-      "at": "2026-12-06T14:02:03.004+01:00"
+      "at": "2026-12-06T14:05:33.747+01:00",
+      "ende": true
     }
   }
 }
