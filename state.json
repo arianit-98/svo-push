@@ -249,7 +249,8 @@
     "b1|h1|aDRhfDk1OTA5NjE|2026-12-05T16:15:00.000+01:00|Schenkenseehalle 1, Schenkenseestraße, D-74523 Schwäbisch Hall|away": true,
     "live|b1|aDRhfDk1OTA5NjE": true,
     "halbzeit|b1|aDRhfDk1OTA5NjE": true,
-    "result|b1|aDRhfDk1OTA5NjE": true
+    "result|b1|aDRhfDk1OTA5NjE": true,
+    "e1jugend|h1|aDRhLXRhZ3xlMWp1Z2VuZHwyMDI2LTEyLTA2|2026-12-06T13:00:00.000+01:00|Mehrzweckhalle, Hermann-Helber-Straße 7, D-71720 Oberstenfeld-Gronau|tag": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1102,7 +1103,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-06T11:50:35.638+01:00",
+    "lastRun": "2026-12-06T12:01:01.316+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
