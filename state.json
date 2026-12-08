@@ -260,7 +260,8 @@
     "halbzeit|d1jugend|aDRhfDk1OTk4NjE": true,
     "result|d1jugend|aDRhfDk1OTk4NjE": true,
     "result-tag|e1jugend|2026-12-06": true,
-    "e2jugend|d4|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTEyLTEy|2026-12-12T12:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|tag": true
+    "e2jugend|d4|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTEyLTEy|2026-12-12T12:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|tag": true,
+    "c1|d4|aDRhfDk1OTIzNzY|2026-12-12T13:00:00.000+01:00|Stauwehrhalle, Nussäckerstraße, D-74081 Heilbronn-Horkheim|away": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1113,7 +1114,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-08T12:00:55.372+01:00",
+    "lastRun": "2026-12-08T13:01:08.533+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
