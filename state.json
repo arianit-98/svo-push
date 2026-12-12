@@ -278,7 +278,8 @@
     "live|b1|aDRhfDk1OTA4NzY": true,
     "result|b1|aDRhfDk1OTA4NzY": true,
     "herren|h1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true,
-    "live|herren|aDRhfDkzOTA1MTE": true
+    "live|herren|aDRhfDkzOTA1MTE": true,
+    "halbzeit|herren|aDRhfDkzOTA1MTE": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1131,7 +1132,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-12T20:35:29.258+01:00",
+    "lastRun": "2026-12-12T20:45:32.401+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1146,8 +1147,8 @@
       "ende": true
     },
     "aDRhfDkzOTA1MTE": {
-      "stand": "16:14",
-      "at": "2026-12-12T20:35:29.258+01:00"
+      "stand": "17:15",
+      "at": "2026-12-12T20:48:45.810+01:00"
     }
   }
 }
