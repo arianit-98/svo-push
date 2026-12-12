@@ -280,7 +280,8 @@
     "herren|h1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true,
     "live|herren|aDRhfDkzOTA1MTE": true,
     "halbzeit|herren|aDRhfDkzOTA1MTE": true,
-    "result|herren|aDRhfDkzOTA1MTE": true
+    "result|herren|aDRhfDkzOTA1MTE": true,
+    "result-tag|e2jugend|2026-12-12": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1133,7 +1134,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-12T21:30:43.298+01:00",
+    "lastRun": "2026-12-13T00:00:59.659+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
