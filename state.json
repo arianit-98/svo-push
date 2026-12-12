@@ -276,7 +276,8 @@
     "d1jugend|d1|aDRhfDk1OTk4ODY|2026-12-13T13:45:00.000+01:00|Glück-Auf-Halle, Fahräckerstraße 2, D-74177 Bad Friedrichshall|away": true,
     "result|c1|aDRhfDk1OTIzNzY": true,
     "live|b1|aDRhfDk1OTA4NzY": true,
-    "result|b1|aDRhfDk1OTA4NzY": true
+    "result|b1|aDRhfDk1OTA4NzY": true,
+    "herren|h1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1129,7 +1130,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-12T15:30:54.877+01:00",
+    "lastRun": "2026-12-12T19:00:51.143+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
