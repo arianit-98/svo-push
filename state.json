@@ -277,7 +277,8 @@
     "result|c1|aDRhfDk1OTIzNzY": true,
     "live|b1|aDRhfDk1OTA4NzY": true,
     "result|b1|aDRhfDk1OTA4NzY": true,
-    "herren|h1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true
+    "herren|h1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true,
+    "live|herren|aDRhfDkzOTA1MTE": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1130,7 +1131,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-12T19:00:51.143+01:00",
+    "lastRun": "2026-12-12T20:05:25.970+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1143,6 +1144,10 @@
       "stand": "30:27",
       "at": "2026-12-12T15:30:54.877+01:00",
       "ende": true
+    },
+    "aDRhfDkzOTA1MTE": {
+      "stand": "3:2",
+      "at": "2026-12-12T20:08:40.118+01:00"
     }
   }
 }
