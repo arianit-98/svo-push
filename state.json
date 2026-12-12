@@ -273,7 +273,8 @@
     "c1|h1|aDRhfDk1OTIzNzY|2026-12-12T13:00:00.000+01:00|Stauwehrhalle, Nussäckerstraße, D-74081 Heilbronn-Horkheim|away": true,
     "live|c1|aDRhfDk1OTIzNzY": true,
     "b1|h1|aDRhfDk1OTA4NzY|2026-12-12T14:15:00.000+01:00|Jahnhalle, Hammerweg 7, D-74821 Mosbach|away": true,
-    "d1jugend|d1|aDRhfDk1OTk4ODY|2026-12-13T13:45:00.000+01:00|Glück-Auf-Halle, Fahräckerstraße 2, D-74177 Bad Friedrichshall|away": true
+    "d1jugend|d1|aDRhfDk1OTk4ODY|2026-12-13T13:45:00.000+01:00|Glück-Auf-Halle, Fahräckerstraße 2, D-74177 Bad Friedrichshall|away": true,
+    "result|c1|aDRhfDk1OTIzNzY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1126,13 +1127,14 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-12T14:00:53.620+01:00",
+    "lastRun": "2026-12-12T14:05:39.810+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
     "aDRhfDk1OTIzNzY": {
       "stand": "40:24",
-      "at": "2026-12-12T14:02:01.569+01:00"
+      "at": "2026-12-12T14:05:39.810+01:00",
+      "ende": true
     }
   }
 }
