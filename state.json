@@ -268,7 +268,8 @@
     "e2jugend|d1|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTEyLTEy|2026-12-12T12:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|tag": true,
     "c1|d1|aDRhfDk1OTIzNzY|2026-12-12T13:00:00.000+01:00|Stauwehrhalle, Nussäckerstraße, D-74081 Heilbronn-Horkheim|away": true,
     "b1|d1|aDRhfDk1OTA4NzY|2026-12-12T14:15:00.000+01:00|Jahnhalle, Hammerweg 7, D-74821 Mosbach|away": true,
-    "herren|d1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true
+    "herren|d1|aDRhfDkzOTA1MTE|2026-12-12T20:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|away": true,
+    "e2jugend|h1|aDRhLXRhZ3xlMmp1Z2VuZHwyMDI2LTEyLTEy|2026-12-12T12:00:00.000+01:00|Sport- und Spielhalle, Dr.-Fritz-Schmitt-Ring, D-74722 Buchen|tag": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1121,7 +1122,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-12T08:05:29.711+01:00",
+    "lastRun": "2026-12-12T11:00:51.994+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {}
