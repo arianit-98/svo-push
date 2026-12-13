@@ -283,7 +283,8 @@
     "result|herren|aDRhfDkzOTA1MTE": true,
     "result-tag|e2jugend|2026-12-12": true,
     "d1jugend|h1|aDRhfDk1OTk4ODY|2026-12-13T13:45:00.000+01:00|Glück-Auf-Halle, Fahräckerstraße 2, D-74177 Bad Friedrichshall|away": true,
-    "live|d1jugend|aDRhfDk1OTk4ODY": true
+    "live|d1jugend|aDRhfDk1OTk4ODY": true,
+    "halbzeit|d1jugend|aDRhfDk1OTk4ODY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1136,7 +1137,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-13T14:05:30.994+01:00",
+    "lastRun": "2026-12-13T14:15:34.946+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1156,8 +1157,8 @@
       "ende": true
     },
     "aDRhfDk1OTk4ODY": {
-      "stand": "11:26",
-      "at": "2026-12-13T14:06:39.110+01:00"
+      "stand": "12:27",
+      "at": "2026-12-13T14:18:46.390+01:00"
     }
   }
 }
