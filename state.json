@@ -285,7 +285,8 @@
     "d1jugend|h1|aDRhfDk1OTk4ODY|2026-12-13T13:45:00.000+01:00|Glück-Auf-Halle, Fahräckerstraße 2, D-74177 Bad Friedrichshall|away": true,
     "live|d1jugend|aDRhfDk1OTk4ODY": true,
     "halbzeit|d1jugend|aDRhfDk1OTk4ODY": true,
-    "result|d1jugend|aDRhfDk1OTk4ODY": true
+    "result|d1jugend|aDRhfDk1OTk4ODY": true,
+    "d2jugend|d4|aDRhfDk2Mzg3MzY|2026-12-19T12:30:00.000+01:00|Sulmhalle, Saarstraße 20, D-74172 Neckarsulm|away": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1138,7 +1139,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-15T09:35:30.709+01:00",
+    "lastRun": "2026-12-15T12:30:46.334+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
