@@ -355,7 +355,7 @@ async function sendLiveIfDue(feed, game, eventKey, now) {
 
 // Live-Spielstand für die App: stille Datennachricht (ohne notification) an live_<team>, angezeigt von
 // LiveSpielstand.java als laufende Benachrichtigung bzw. Live Update ab Android 16. Das Topic
-// abonniert nur, wer auf /de/app/ den Schalter "Live-Spielstand" einschaltet; Web-Push (iPhone) und
+// abonniert nur, wer auf /app/ den Schalter "Live-Spielstand" einschaltet; Web-Push (iPhone) und
 // ältere App-Versionen bekommen nichts davon mit. Solange H4A live meldet, jeder Lauf mit neuem Stand
 // (sonst alle LIVE_ERNEUERN_MINUTES), danach einmal "live_ende" mit dem letzten Stand.
 async function sendLiveStand(feed, game, eventKey, now) {

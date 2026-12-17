@@ -12,7 +12,7 @@ import { DateTime } from "luxon";
 import { FEEDS, H4A_URL } from "./feeds.mjs";
 
 const TZ = "Europe/Berlin";
-const TEAMS_URL = "https://svohandball.de/de/app/svo-widget.php?teams";
+const TEAMS_URL = "https://svohandball.de/app/svo-widget.php?teams";
 
 const jetzt = DateTime.now().setZone(TZ);
 // Kommende Spiele erwarten wir nur am Saisonanfang (September bis Dezember). Im Frühjahr sind

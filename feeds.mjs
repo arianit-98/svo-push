@@ -13,8 +13,8 @@ export const H4A_URL = "https://spo.handball4all.de/service/if_g_json.php";
 
 // deeplink: Mannschaftsseite mit Anker #spielplan-<team> (Schlüssel aus svo-widget.php?teams, nicht teamKey) –
 // die Seite schaltet aufs Team um und scrollt zu Spielplan & Tabelle (seit 01.12.2026, vorher /de/app/<team>.php;
-// die bleibt erreichbar und leitet auf der neuen Website hierher weiter). Alte /de/-Adressen: nach dem Umzug leitet die .htaccess per 301 auf die neuen
-// Seiten, der Anker bleibt dabei erhalten. Muss https auf svohandball.de sein, sonst verwirft die App den Link.
+// die bleibt erreichbar und leitet hierher weiter). Seit 17.12.2026 die neuen Adressen ohne /de/; alte leiten per 301 auf diese
+// Seiten weiter, der Anker bleibt dabei erhalten. Muss https auf svohandball.de sein, sonst verwirft die App den Link.
 export const FEEDS = [
   {
     teamKey: "herren",
@@ -23,7 +23,7 @@ export const FEEDS = [
     org: 216,          // Baden-Württembergischer Handball-Verband
     classId: 161161,   // Männer-Landesliga Staffel 1, Saison 26/27
     teamMatch: "SV Obrigheim",
-    deeplink: "https://svohandball.de/de/mannschaften/1-mannschaft/#spielplan-herren",
+    deeplink: "https://svohandball.de/mannschaften/herren/#spielplan-herren",
     resultMinMinutes: 75, // 2 × 30 min
     // Derby-Modus (derby.mjs): eigene Texte für das Spiel gegen `gegner` am Tag `datum` (Spieltag laut H4A).
     // Bei einer Verlegung auf einen anderen Tag `datum` anpassen. Ohne `deeplink` öffnet die Push die Mannschaftsseite (oben).
@@ -33,7 +33,7 @@ export const FEEDS = [
         gegner: /Neckarelz/i,
         datum: "2026-11-14",
         name: "Neckar-Derby",
-        deeplink: "https://svohandball.de/de/app/derby.php",
+        deeplink: "https://svohandball.de/app/derby.php",
         zeile: "Germanen gegen Piranhas",
         zeileH1: "Ab in die Pattberghalle!",
         sieg: "Die Neckar-Hoheit liegt in Obrigheim!",
@@ -44,7 +44,7 @@ export const FEEDS = [
         gegner: /Neckarelz/i,
         datum: "2027-01-23",
         name: "Neckar-Derby",
-        deeplink: "https://svohandball.de/de/app/derby.php",
+        deeplink: "https://svohandball.de/app/derby.php",
         zeile: "Germanen gegen Piranhas",
         zeileH1: "Ab in die Neckarhalle!",
         sieg: "Die Neckar-Hoheit liegt in Obrigheim!",
@@ -58,7 +58,7 @@ export const FEEDS = [
     org: 216,
     classId: 161571,   // Männer 2. Bezirksklasse Gruppe 1, Saison 26/27
     teamMatch: "SV Obrigheim 2",
-    deeplink: "https://svohandball.de/de/mannschaften/1-mannschaft/#spielplan-herren2",
+    deeplink: "https://svohandball.de/mannschaften/herren/#spielplan-herren2",
     resultMinMinutes: 75, // 2 × 30 min
   },
   {
@@ -68,7 +68,7 @@ export const FEEDS = [
     org: 216,
     classId: 165801,   // mC-Jugend Bezirksklasse Gruppe 1, Saison 26/27
     teamMatch: "Neck-Obrig",   // "JSG Neck-Obrig"
-    deeplink: "https://svohandball.de/de/mannschaften/c-jugend/#spielplan-c1",
+    deeplink: "https://svohandball.de/mannschaften/c-jugend/#spielplan-c1",
     resultMinMinutes: 65, // 2 × 25 min
   },
   {
@@ -78,7 +78,7 @@ export const FEEDS = [
     org: 216,
     classId: 165711,   // mB-Jugend Bezirksliga Gruppe 1, Saison 26/27
     teamMatch: "Neck-Obrig",
-    deeplink: "https://svohandball.de/de/mannschaften/B-Jugend/#spielplan-b1",
+    deeplink: "https://svohandball.de/mannschaften/b-jugend/#spielplan-b1",
     resultMinMinutes: 65, // 2 × 25 min
   },
   {
@@ -88,7 +88,7 @@ export const FEEDS = [
     org: 216,
     classId: 166111,   // mD-Jugend, Saison 26/27
     teamMatch: "JSG Neck-Obrig",
-    deeplink: "https://svohandball.de/de/mannschaften/DJugend/#spielplan-d1",
+    deeplink: "https://svohandball.de/mannschaften/d-jugend/#spielplan-d1",
     resultMinMinutes: 55, // 2 × 20 min
   },
   {
@@ -98,7 +98,7 @@ export const FEEDS = [
     org: 216,
     classId: 166131,   // mD-Jugend, Saison 26/27
     teamMatch: "JSG Neck-Obrig 2",
-    deeplink: "https://svohandball.de/de/mannschaften/DJugend/#spielplan-d2",
+    deeplink: "https://svohandball.de/mannschaften/d-jugend/#spielplan-d2",
     resultMinMinutes: 55, // 2 × 20 min
   },
   // E-Jugend: Turniere mit mehreren Spielen pro Tag (KO, 6+1 bzw. 4+1, FUN). spieltag: true heißt
@@ -110,7 +110,7 @@ export const FEEDS = [
     org: 216,
     classId: 169031,   // gE-Jugend Bezirksoberliga (6+1), Saison 26/27
     teamMatch: "JSG Neck-Obrig",
-    deeplink: "https://svohandball.de/de/mannschaften/EJugend/#spielplan-e1",
+    deeplink: "https://svohandball.de/mannschaften/e-jugend/#spielplan-e1",
     resultMinMinutes: 30, // nach dem letzten Spiel des Tages
     spieltag: true,
   },
@@ -121,7 +121,7 @@ export const FEEDS = [
     org: 216,
     classId: 169196,   // gE-Jugend Bezirksklasse Gruppe 2 Nord (4+1 A), Saison 26/27
     teamMatch: "JSG Neck-Obrig 2",
-    deeplink: "https://svohandball.de/de/mannschaften/EJugend/#spielplan-e2",
+    deeplink: "https://svohandball.de/mannschaften/e-jugend/#spielplan-e2",
     resultMinMinutes: 30,
     spieltag: true,
   },
