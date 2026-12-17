@@ -33,18 +33,18 @@ export const FEEDS = [
         gegner: /Neckarelz/i,
         datum: "2026-11-14",
         name: "Neckar-Derby",
-        deeplink: "https://svohandball.de/app/derby.php",
+        deeplink: "https://svohandball.de/neckar-derby",
         zeile: "Germanen gegen Piranhas",
         zeileH1: "Ab in die Pattberghalle!",
         sieg: "Die Neckar-Hoheit liegt in Obrigheim!",
       },
       {
-        // Rückspiel: Sa 23.01.2027 18:00, SVO – HA Neckarelz, Neckarhalle. derby.php wird bis dahin für das
-        // Rückspiel neu gebaut (gleiche Adresse); die erste Erinnerung geht am Di 19.01.2027 18:00 raus.
+        // Rückspiel: Sa 23.01.2027 18:00, SVO – HA Neckarelz, Neckarhalle. Die Seite schaltet am 16.01.2027
+        // selbst aufs Rückspiel um (gleiche Adresse); die erste Erinnerung geht am Di 19.01.2027 18:00 raus.
         gegner: /Neckarelz/i,
         datum: "2027-01-23",
         name: "Neckar-Derby",
-        deeplink: "https://svohandball.de/app/derby.php",
+        deeplink: "https://svohandball.de/neckar-derby",
         zeile: "Germanen gegen Piranhas",
         zeileH1: "Ab in die Neckarhalle!",
         sieg: "Die Neckar-Hoheit liegt in Obrigheim!",
