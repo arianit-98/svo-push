@@ -39,8 +39,8 @@ export const FEEDS = [
         sieg: "Die Neckar-Hoheit liegt in Obrigheim!",
       },
       {
-        // Rückspiel: Sa 23.01.2027 18:00, SVO – HA Neckarelz, Neckarhalle. Die Seite schaltet am 16.01.2027
-        // selbst aufs Rückspiel um (gleiche Adresse); die erste Erinnerung geht am Di 19.01.2027 18:00 raus.
+        // Rückspiel: Sa 23.01.2027 18:00, SVO – HA Neckarelz, Neckarhalle. Die Seite zeigt seit 17.12.2026 das Rückspiel
+        // (gleiche Adresse); die erste Erinnerung geht am Di 19.01.2027 18:00 raus.
         gegner: /Neckarelz/i,
         datum: "2027-01-23",
         name: "Neckar-Derby",
