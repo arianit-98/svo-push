@@ -6,6 +6,7 @@ import { getMessaging } from "firebase-admin/messaging";
 import { FEEDS, H4A_URL } from "./feeds.mjs";   // Teams und Liga-IDs
 import { liveAktion, liveLaeuft, liveOffen, halbzeitStand } from "./live.mjs";
 import { derbyFuer, derbyErinnerung, derbyLiveTitel, derbyHalbzeit, derbyErgebnis } from "./derby.mjs";
+import { gespeicherteSpiele, verschwundeneMarkieren } from "./ausfall.mjs";
 
 const TZ = "Europe/Berlin";
 const STATE_PATH = "./state.json";
@@ -106,6 +107,10 @@ async function fetchTextWithRetry(url, attempts = 4) {
 // ====== Dry-Run (lokal testen: DRY_RUN=1 node index.mjs) ======
 // Sendet nichts, schreibt state.json nicht und braucht keinen Firebase-Key.
 const DRY_RUN = process.env.DRY_RUN === "1";
+// Nur im Dry-Run: TEST_NOW=2026-12-18T12:31 tut so, als wäre es dieser Zeitpunkt, TEST_AUSFALL=1 so, als
+// antworte Handball4all nicht (ohne Abfragen).
+const TEST_NOW = DRY_RUN ? (process.env.TEST_NOW || "").trim() : "";
+const TEST_AUSFALL = DRY_RUN && process.env.TEST_AUSFALL === "1";
 
 // ====== Prüfmodus (GitHub: Workflow "Push Scheduler" von Hand mit "validate_only" starten) ======
 // Wie ein echter Lauf mit Firebase-Key, aber Firebase prüft die Nachrichten nur und stellt nichts zu.
@@ -647,7 +652,7 @@ async function processAdminQueue(now) {
 
 // ====== Hauptlauf ======
 (async () => {
-  const now = DateTime.now().setZone(TZ);
+  const now = TEST_NOW ? DateTime.fromISO(TEST_NOW, { zone: TZ }) : DateTime.now().setZone(TZ);
   const lookahead = now.plus({ days: LOOKAHEAD_DAYS });
 
   if (VALIDATE_ONLY) {
@@ -713,22 +718,27 @@ async function processAdminQueue(now) {
     console.log(`Loading H4A games for ${feed.teamKey} (class ${feed.classId})...`);
 
     let games;
+    let ausfall = false;
     try {
+      if (TEST_AUSFALL) throw new Error("TEST_AUSFALL");
       games = await loadGames(feed);
     } catch (e) {
       // WICHTIG: nicht den ganzen Run killen (sonst bleiben auch andere Teams/State stehen)
       const code = e?.cause?.code || e?.code || e?.message || "";
       console.log(`WARN: Failed to load games for ${feed.teamKey}. code=${code}. Will try again next run.`);
-      continue;
+      // Notlösung: an die zuletzt gespeicherten Spiele erinnern (ohne Ergebnisse, Liveticker, Verlegungen)
+      ausfall = true;
+      games = gespeicherteSpiele(state.events, feed, now, TZ);
     }
 
-    console.log(`  ${games.length} games found for ${feed.teamKey}`);
+    console.log(`  ${games.length} ${ausfall ? "saved games (H4A down)" : "games found"} for ${feed.teamKey}`);
 
     // E-Jugend: Ergebnisse als Zusammenfassung pro Spieltag, Erinnerungen pro Spieltag
-    if (feed.spieltag) {
+    if (feed.spieltag && !ausfall) {
       await sendSpieltagErgebnisse(feed, games, now, resultsSince);
       games = spieltagEreignisse(feed, games);
     }
+    if (!ausfall) verschwundeneMarkieren(state.events, feed, games, now);
 
     for (const game of games) {
       const { start, summary, location, uid, homeAway, opponent } = game;
@@ -736,13 +746,16 @@ async function processAdminQueue(now) {
       // Event-Key
       const eventKey = Buffer.from(uid).toString("base64url");
 
-      // Ergebnis kommt oft erst Stunden nach dem Spiel, deshalb vor dem 6-Stunden-Filter
-      await sendResultIfDue(feed, game, eventKey, now, resultsSince);
-      await sendLiveIfDue(feed, game, eventKey, now);
-      // Vor sendLiveStand: der Halbzeit-Push braucht den Live-Zustand, bevor er auf "Ende" geht
-      await sendHalbzeitIfDue(feed, game, eventKey, now);
-      await sendLiveStand(feed, game, eventKey, now);
-      if (liveLaeuft(game, now) || liveOffen(state.live[eventKey], game, now)) liveFeeds.add(feed);
+      // Nicht bei einem Ausfall: "kein Liveticker, keine Tore" hieße sonst Halbzeit oder Spielende
+      if (!ausfall) {
+        // Ergebnis kommt oft erst Stunden nach dem Spiel, deshalb vor dem 6-Stunden-Filter
+        await sendResultIfDue(feed, game, eventKey, now, resultsSince);
+        await sendLiveIfDue(feed, game, eventKey, now);
+        // Vor sendLiveStand: der Halbzeit-Push braucht den Live-Zustand, bevor er auf "Ende" geht
+        await sendHalbzeitIfDue(feed, game, eventKey, now);
+        await sendLiveStand(feed, game, eventKey, now);
+        if (liveLaeuft(game, now) || liveOffen(state.live[eventKey], game, now)) liveFeeds.add(feed);
+      }
 
       if (start < now.minus({ hours: 6 })) continue;
       if (start > lookahead) continue;
