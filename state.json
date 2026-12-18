@@ -290,7 +290,8 @@
     "herren2|d4|aDRhfDk0NTAzNTY|2026-12-19T16:00:00.000+01:00|Jahnhalle, Hammerweg 7, D-74821 Mosbach|away": true,
     "d1jugend|d4|aDRhfDk1OTk4NTY|2026-12-20T11:00:00.000+01:00|Weibertreuhalle, Rossäckerstraße, D-74189 Weinsberg|away": true,
     "herren|d4|aDRhfDkzOTA1NDE|2026-12-20T15:00:00.000+01:00|Riedhalle, Höpfigheimer Straße 54, D-71711 Steinheim/Murr|away": true,
-    "d2jugend|d1|aDRhfDk2Mzg3MzY|2026-12-19T12:30:00.000+01:00|Sulmhalle, Saarstraße 20, D-74172 Neckarsulm|away": true
+    "d2jugend|d1|aDRhfDk2Mzg3MzY|2026-12-19T12:30:00.000+01:00|Sulmhalle, Saarstraße 20, D-74172 Neckarsulm|away": true,
+    "herren2|d1|aDRhfDk0NTAzNTY|2026-12-19T16:00:00.000+01:00|Jahnhalle, Hammerweg 7, D-74821 Mosbach|away": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1143,7 +1144,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-18T12:30:58.423+01:00",
+    "lastRun": "2026-12-18T16:00:59.359+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {}
