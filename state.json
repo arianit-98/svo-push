@@ -295,7 +295,8 @@
     "d1jugend|d1|aDRhfDk1OTk4NTY|2026-12-20T11:00:00.000+01:00|Weibertreuhalle, Rossäckerstraße, D-74189 Weinsberg|away": true,
     "d2jugend|h1|aDRhfDk2Mzg3MzY|2026-12-19T12:30:00.000+01:00|Sulmhalle, Saarstraße 20, D-74172 Neckarsulm|away": true,
     "live|d2jugend|aDRhfDk2Mzg3MzY": true,
-    "halbzeit|d2jugend|aDRhfDk2Mzg3MzY": true
+    "halbzeit|d2jugend|aDRhfDk2Mzg3MzY": true,
+    "result|d2jugend|aDRhfDk2Mzg3MzY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1148,13 +1149,14 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-19T13:25:31.059+01:00",
+    "lastRun": "2026-12-19T13:30:57.106+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
     "aDRhfDk2Mzg3MzY": {
       "stand": "29:28",
-      "at": "2026-12-19T13:26:40.302+01:00"
+      "at": "2026-12-19T13:30:57.106+01:00",
+      "ende": true
     }
   }
 }
