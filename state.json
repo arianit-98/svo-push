@@ -300,7 +300,8 @@
     "herren|d1|aDRhfDkzOTA1NDE|2026-12-20T15:00:00.000+01:00|Riedhalle, Höpfigheimer Straße 54, D-71711 Steinheim/Murr|away": true,
     "herren2|h1|aDRhfDk0NTAzNTY|2026-12-19T16:00:00.000+01:00|Jahnhalle, Hammerweg 7, D-74821 Mosbach|away": true,
     "live|herren2|aDRhfDk0NTAzNTY": true,
-    "halbzeit|herren2|aDRhfDk0NTAzNTY": true
+    "halbzeit|herren2|aDRhfDk0NTAzNTY": true,
+    "result|herren2|aDRhfDk0NTAzNTY": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1153,7 +1154,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-19T17:35:38.129+01:00",
+    "lastRun": "2026-12-19T17:45:53.112+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
@@ -1164,7 +1165,8 @@
     },
     "aDRhfDk0NTAzNTY": {
       "stand": "27:26",
-      "at": "2026-12-19T17:35:38.129+01:00"
+      "at": "2026-12-19T17:45:53.112+01:00",
+      "ende": true
     }
   }
 }
