@@ -301,7 +301,8 @@
     "herren2|h1|aDRhfDk0NTAzNTY|2026-12-19T16:00:00.000+01:00|Jahnhalle, Hammerweg 7, D-74821 Mosbach|away": true,
     "live|herren2|aDRhfDk0NTAzNTY": true,
     "halbzeit|herren2|aDRhfDk0NTAzNTY": true,
-    "result|herren2|aDRhfDk0NTAzNTY": true
+    "result|herren2|aDRhfDk0NTAzNTY": true,
+    "d1jugend|h1|aDRhfDk1OTk4NTY|2026-12-20T11:00:00.000+01:00|Weibertreuhalle, Rossäckerstraße, D-74189 Weinsberg|away": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1154,7 +1155,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-20T05:50:48.722+01:00",
+    "lastRun": "2026-12-20T10:01:03.577+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
