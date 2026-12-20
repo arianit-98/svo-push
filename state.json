@@ -307,7 +307,8 @@
     "result|d1jugend|aDRhfDk1OTk4NTY": true,
     "herren|h1|aDRhfDkzOTA1NDE|2026-12-20T15:00:00.000+01:00|Riedhalle, Höpfigheimer Straße 54, D-71711 Steinheim/Murr|away": true,
     "live|herren|aDRhfDkzOTA1NDE": true,
-    "halbzeit|herren|aDRhfDkzOTA1NDE": true
+    "halbzeit|herren|aDRhfDkzOTA1NDE": true,
+    "result|herren|aDRhfDkzOTA1NDE": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1160,7 +1161,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-20T16:30:50.682+01:00",
+    "lastRun": "2026-12-20T16:35:33.065+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
