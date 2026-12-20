@@ -304,7 +304,8 @@
     "result|herren2|aDRhfDk0NTAzNTY": true,
     "d1jugend|h1|aDRhfDk1OTk4NTY|2026-12-20T11:00:00.000+01:00|Weibertreuhalle, Rossäckerstraße, D-74189 Weinsberg|away": true,
     "live|d1jugend|aDRhfDk1OTk4NTY": true,
-    "result|d1jugend|aDRhfDk1OTk4NTY": true
+    "result|d1jugend|aDRhfDk1OTk4NTY": true,
+    "herren|h1|aDRhfDkzOTA1NDE|2026-12-20T15:00:00.000+01:00|Riedhalle, Höpfigheimer Straße 54, D-71711 Steinheim/Murr|away": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1157,7 +1158,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-20T12:05:49.559+01:00",
+    "lastRun": "2026-12-20T14:01:05.474+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {
