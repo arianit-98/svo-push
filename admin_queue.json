@@ -25,6 +25,15 @@
       "topic": "all",
       "deeplink": "https://svohandball.de/neckar-derby",
       "createdAt": "2026-12-24T20:13:57.642+01:00"
+    },
+    {
+      "id": "admin|2027-01-07T18:00:00.000+01:00|🔔 Verpasse kein Spiel mehr!|Wähle deine Mannschaft aus und du bekommst Erinnerungen vor dem Spiel, das Ergebnis danach und neu auch den Spielbericht direkt aufs Handy. Einfach hier tippen und einschalten. 💛💙",
+      "sendAt": "2027-01-07T18:00:00.000+01:00",
+      "title": "🔔 Verpasse kein Spiel mehr!",
+      "body": "Wähle deine Mannschaft aus und du bekommst Erinnerungen vor dem Spiel, das Ergebnis danach und neu auch den Spielbericht direkt aufs Handy. Einfach hier tippen und einschalten. 💛💙",
+      "topic": "all",
+      "deeplink": "https://svohandball.de/app/",
+      "createdAt": "2026-12-24T20:58:15.244+01:00"
     }
   ]
 }
