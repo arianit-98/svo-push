@@ -19,6 +19,14 @@ on:
         description: "Optional: Zeitpunkt (deutsche Zeit), z.B. 20.09.2026 17:00 oder 2026-09-20T17:00. Leer = sofort senden."
         required: false
         type: string
+      aktion:
+        description: "Nur für admin-push.php: aendern oder loeschen (eingeplante Nachricht). Leer = neue Nachricht."
+        required: false
+        type: string
+      eintrag:
+        description: "Nur mit aktion: Kürzel der eingeplanten Nachricht"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -56,6 +64,8 @@ jobs:
           BODY: ${{ inputs.body }}
           SEND_AT: ${{ inputs.send_at }}
           DEEPLINK: ${{ inputs.deeplink }}
+          AKTION: ${{ inputs.aktion }}
+          EINTRAG: ${{ inputs.eintrag }}
         run: node scripts/admin_push_dispatch.mjs
 
       - name: Commit queue changes (if any)

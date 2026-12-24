@@ -15,6 +15,16 @@ const SEND_AT = (process.env.SEND_AT || "").trim(); // "YYYY-MM-DDTHH:MM" oder "
 
 const DEEPLINK = (process.env.DEEPLINK || "").trim(); // optional: Seite beim Antippen
 
+// Eingeplante Nachricht ändern oder löschen (Reiter „Geplant“ auf admin-push.php, 24.12.2026). EINTRAG = Kürzel ihrer id,
+// in admin-push.php (svoKuerzel) genauso gerechnet. Verschickt wird dabei nie etwas.
+const AKTION = (process.env.AKTION || "").trim();
+const EINTRAG = (process.env.EINTRAG || "").trim();
+const kuerzel = (id) => createHash("sha256").update(id).digest("hex").slice(0, 24);
+if (AKTION && !["aendern", "loeschen"].includes(AKTION)) {
+  console.error(`Unbekannte Aktion "${AKTION}"`);
+  process.exit(1);
+}
+
 if (!TITLE || !BODY) {
   console.error("Missing TITLE/BODY");
   process.exit(1);
@@ -78,7 +88,46 @@ async function sendNow() {
   console.log("✅ Admin push sent to topic=all");
 }
 
+function warteschlangeAendern() {
+  const q = loadQueue();
+  const i = q.items.findIndex((it) => kuerzel(it.id || "") === EINTRAG);
+  if (i < 0) {
+    console.error("Diese eingeplante Nachricht gibt es nicht (mehr).");
+    process.exit(1);
+  }
+  const alt = q.items[i];
+  const now = DateTime.now().setZone(TZ);
+  if (DateTime.fromISO(alt.sendAt, { zone: TZ }) <= now) {
+    console.error("Die Nachricht ist schon fällig und lässt sich nicht mehr ändern.");
+    process.exit(1);
+  }
+  if (AKTION === "loeschen") {
+    q.items.splice(i, 1);
+    saveQueue(q);
+    console.log(`✅ Gelöscht: ${alt.sendAt} "${alt.title}"`);
+    return;
+  }
+  const dt = SEND_AT ? parseSendAt(SEND_AT) : null;
+  if (!dt || dt <= now) {
+    console.error(`Zeitpunkt "${SEND_AT}" ist ungültig oder schon vorbei – nichts geändert.`);
+    process.exit(1);
+  }
+  const { deeplink, ...rest } = alt;
+  const neu = { ...rest, id: `admin|${dt.toISO()}|${TITLE}|${BODY}`, sendAt: dt.toISO(), title: TITLE, body: BODY, ...(DEEPLINK ? { deeplink: DEEPLINK } : {}), changedAt: now.toISO() };
+  if (q.items.some((it, k) => k !== i && it.id === neu.id)) {
+    console.error("Genau diese Nachricht ist schon eingeplant – nichts geändert.");
+    process.exit(1);
+  }
+  q.items[i] = neu;
+  saveQueue(q);
+  console.log(`✅ Geändert: ${dt.toFormat("dd.LL.yyyy HH:mm")} "${TITLE}"`);
+}
+
 (async () => {
+  if (AKTION) {
+    warteschlangeAendern();
+    return;
+  }
   if (!SEND_AT) {
     await sendNow();
     return;
