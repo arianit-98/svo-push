@@ -1,5 +1,6 @@
 import fs from "fs";
 import dns from "dns";
+import { createHash } from "crypto";
 import { DateTime } from "luxon";
 import { initializeApp, cert } from "firebase-admin/app";
 import { getMessaging } from "firebase-admin/messaging";
@@ -7,6 +8,7 @@ import { FEEDS, H4A_URL } from "./feeds.mjs";   // Teams und Liga-IDs
 import { liveAktion, liveLaeuft, liveOffen, halbzeitStand } from "./live.mjs";
 import { derbyFuer, derbyErinnerung, derbyLiveTitel, derbyHalbzeit, derbyErgebnis } from "./derby.mjs";
 import { gespeicherteSpiele, verschwundeneMarkieren } from "./ausfall.mjs";
+import { BERICHTE_URL, faelligeBerichte, nachtruhe } from "./berichte.mjs";
 
 const TZ = "Europe/Berlin";
 const STATE_PATH = "./state.json";
@@ -111,6 +113,8 @@ const DRY_RUN = process.env.DRY_RUN === "1";
 // antworte Handball4all nicht (ohne Abfragen).
 const TEST_NOW = DRY_RUN ? (process.env.TEST_NOW || "").trim() : "";
 const TEST_AUSFALL = DRY_RUN && process.env.TEST_AUSFALL === "1";
+// Nur im Dry-Run: TEST_BERICHTE=<datei> statt der neuen Spielberichte von der Website
+const TEST_BERICHTE = DRY_RUN ? (process.env.TEST_BERICHTE || "").trim() : "";
 
 // ====== Prüfmodus (GitHub: Workflow "Push Scheduler" von Hand mit "validate_only" starten) ======
 // Wie ein echter Lauf mit Firebase-Key, aber Firebase prüft die Nachrichten nur und stellt nichts zu.
@@ -554,7 +558,8 @@ function makeCollapseId(prefix, teamKey, eventKey) {
 }
 
 // target: { topic: "..." } oder { condition: "'a' in topics || 'b' in topics" }
-async function sendPush(target, title, body, data = {}, collapseId = null) {
+// webTag: auch in der Web-App (iPhone) ersetzt eine Nachricht mit gleichem collapseId die vorige (dann ohne erneuten Ton)
+async function sendPush(target, title, body, data = {}, collapseId = null, webTag = false) {
   const msg = {
     ...target,
     notification: { title, body },
@@ -564,6 +569,7 @@ async function sendPush(target, title, body, data = {}, collapseId = null) {
   if (collapseId) {
     msg.android = { notification: { tag: collapseId } };
     msg.apns = { headers: { "apns-collapse-id": collapseId } };
+    if (webTag) msg.webpush = { notification: { title, body, tag: collapseId } };
   }
 
   if (DRY_RUN) {
@@ -650,6 +656,31 @@ async function processAdminQueue(now) {
   }
 }
 
+// ====== Neue Spielberichte (berichte.mjs) ======
+// Je Team eine Sendung (3 Topics, FCM erlaubt 5 pro Bedingung). Wer mehrere JSG-Teams abonniert hat, bekommt einen Bericht für alle
+// Teams dadurch mehrfach zugestellt, wegen des gleichen collapseId bleibt aber nur eine Benachrichtigung stehen.
+// Gemerkt wird je Bericht und Team: Bricht der Versand ab, holt der nächste Lauf nur die fehlenden Teams nach.
+async function processBerichte(now) {
+  if (nachtruhe(now)) return;
+  try {
+    const text = TEST_BERICHTE ? fs.readFileSync(TEST_BERICHTE, "utf8") : await fetchTextWithRetry(BERICHTE_URL, 2);
+    for (const n of faelligeBerichte(JSON.parse(text).berichte, now)) {
+      const tag = "bericht-" + createHash("sha256").update(n.id).digest("hex").slice(0, 16);
+      for (const team of n.teams) {
+        const id = `bericht|${n.id}|${team}`;
+        if (wasSent(id)) continue;
+        console.log(`BERICHT: SENDING -> team=${team} ${n.id}`);
+        await sendPush({ condition: anyTopicCondition(Object.values(TOPICS[team])) }, n.titel, n.text,
+          { kind: "bericht", team, deeplink: n.deeplink }, tag, true);
+        markSent(id);
+      }
+    }
+  } catch (e) {
+    // Website nicht erreichbar o.ä.: Erinnerungen und Ergebnisse gehen vor, nächster Lauf versucht es wieder
+    console.log(`WARN: Spielberichte nicht verarbeitet: ${e?.message || e}`);
+  }
+}
+
 // ====== Hauptlauf ======
 (async () => {
   const now = TEST_NOW ? DateTime.fromISO(TEST_NOW, { zone: TZ }) : DateTime.now().setZone(TZ);
@@ -706,6 +737,9 @@ async function processAdminQueue(now) {
 
   // 0b) GEPLANTE ADMIN-PUSHES
   await processAdminQueue(now);
+
+  // 0c) NEUE SPIELBERICHTE
+  await processBerichte(now);
 
   // 1) NORMALER SCHEDULER (Handball4all)
   const liveFeeds = new Set(); // Teams mit laufendem Spiel, für die Live-Schleife (2)
