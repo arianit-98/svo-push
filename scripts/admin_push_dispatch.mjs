@@ -1,4 +1,5 @@
 import fs from "fs";
+import { createHash } from "crypto";
 import { initializeApp, cert, getApps } from "firebase-admin/app";
 import { getMessaging } from "firebase-admin/messaging";
 import { DateTime } from "luxon";
@@ -68,7 +69,10 @@ async function sendNow() {
     notification: { title: TITLE, body: BODY },
     data: { kind: "admin", sentAt: DateTime.now().setZone(TZ).toISO(), ...(DEEPLINK ? { deeplink: DEEPLINK } : {}) },
     android: { notification: { tag: "admin-broadcast" } },
-    apns: { headers: { "apns-collapse-id": "admin-broadcast" } }
+    apns: { headers: { "apns-collapse-id": "admin-broadcast" } },
+    // Web-Push (iPhone): dieselbe Nachricht ersetzt sich, verschiedene bleiben nebeneinander stehen.
+    // Kein fester Wert, weil der Service Worker beim Ersetzen nicht erneut meldet.
+    webpush: { notification: { title: TITLE, body: BODY, tag: "admin-" + createHash("sha256").update(`${TITLE}\n${BODY}`).digest("hex").slice(0, 16) } }
   });
 
   console.log("✅ Admin push sent to topic=all");
