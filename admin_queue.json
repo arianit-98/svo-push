@@ -1,22 +1,12 @@
 {
   "items": [
     {
-      "id": "admin|2026-11-09T19:00:00.000+01:00|🔥 Es ist Neckar-Derby-Woche!|Samstag, 20 Uhr: Germanen gegen Piranhas, zum ersten Mal in der Landesliga. Alle Infos zum Derby hier.",
-      "sendAt": "2026-11-09T19:00:00.000+01:00",
-      "title": "🔥 Es ist Neckar-Derby-Woche!",
-      "body": "Samstag, 20 Uhr: Germanen gegen Piranhas, zum ersten Mal in der Landesliga. Alle Infos zum Derby hier.",
+      "id": "admin|2026-12-31T23:30:00.000+01:00|Frohes neues Jahr 2027 🎆|Die Handballabteilung wünscht euch einen guten Rutsch und ein gesundes, glückliches neues Jahr! Danke für eure Unterstützung, wir sehen uns 2027 wieder in der Halle 💙💛",
+      "sendAt": "2026-12-31T23:30:00.000+01:00",
+      "title": "Frohes neues Jahr 2027 🎆",
+      "body": "Die Handballabteilung wünscht euch einen guten Rutsch und ein gesundes, glückliches neues Jahr! Danke für eure Unterstützung, wir sehen uns 2027 wieder in der Halle 💙💛",
       "topic": "all",
-      "deeplink": "https://svohandball.de/de/app/derby.php",
-      "createdAt": "2026-11-09T07:54:10.953+01:00"
-    },
-    {
-      "id": "admin|2026-11-14T09:00:00.000+01:00|🔥 Heute ist Neckar-Derby!|Erst die Jugend, am Abend das Neckar-Derby: HA Neckarelz – SV Obrigheim, 20:00 Uhr in der Pattberghalle.",
-      "sendAt": "2026-11-14T09:00:00.000+01:00",
-      "title": "🔥 Heute ist Neckar-Derby!",
-      "body": "Erst die Jugend, am Abend das Neckar-Derby: HA Neckarelz – SV Obrigheim, 20:00 Uhr in der Pattberghalle.",
-      "topic": "all",
-      "deeplink": "https://svohandball.de/de/app/derby.php",
-      "createdAt": "2026-11-09T07:54:38.606+01:00"
+      "createdAt": "2026-12-24T20:07:15.985+01:00"
     }
   ]
 }
