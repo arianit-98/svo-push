@@ -628,6 +628,18 @@ function loadAdminQueue() {
   }
 }
 
+// Push auf einen eingeplanten Bericht: Ist er (noch) nicht online, z.B. weil er verschoben wurde, warten statt alle auf eine
+// Fehlerseite zu schicken – höchstens ADMIN_MAX_DELAY_MINUTES, dann verfällt die Push. Nur ein klares 404 hält sie auf.
+async function berichtFehlt(link) {
+  if (!/^https:\/\/svohandball\.de\/berichte\//.test(link)) return false;
+  try {
+    const res = await fetch(link.split("#")[0], { method: "HEAD", signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+    return res.status === 404;
+  } catch {
+    return false;
+  }
+}
+
 async function processAdminQueue(now) {
   for (const it of loadAdminQueue()) {
     const sendAt = DateTime.fromISO(norm(it.sendAt), { zone: TZ });
@@ -649,8 +661,13 @@ async function processAdminQueue(now) {
       continue;
     }
 
-    console.log(`ADMIN QUEUE: SENDING -> topic=${topic} sendAt=${sendAt.toISO()}`);
     const deeplink = norm(it.deeplink);
+    if (await berichtFehlt(deeplink)) {
+      console.log(`ADMIN QUEUE: Bericht noch nicht online, nächster Lauf versucht es wieder: ${deeplink}`);
+      continue;
+    }
+
+    console.log(`ADMIN QUEUE: SENDING -> topic=${topic} sendAt=${sendAt.toISO()}`);
     await sendToTopic(topic, title, body, { kind: "admin", scheduledAt: sendAt.toISO(), ...(deeplink ? { deeplink } : {}) }, "admin-broadcast");
     markSent(id);
   }
