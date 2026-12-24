@@ -26,6 +26,18 @@ assert.ok(derbyFuer(herren, derbySpiel, zeit("2026-11-16T19:00")), "Ergebnis bis
 assert.equal(derbyFuer(herren2, derbySpiel, jetzt), null, "anderes Team");
 assert.equal(derbyFuer(herren, { ...derbySpiel, spieltag: true }, jetzt), null, "nie bei Spieltagen");
 
+// Herren 2: Derby der Zweiten am selben Tag
+const zweite = { opponent: "TV Mosbach 2", homeAway: "home", start: zeit("2027-01-23T16:00") };
+const z = derbyFuer(herren2, zweite, jetzt);
+assert.equal(z?.deeplink, "https://svohandball.de/neckar-derby#derby-der-zweiten");
+assert.equal(derbyFuer(herren2, { ...zweite, start: zeit("2026-12-19T16:00") }, jetzt), null, "Hinspiel in Mosbach ohne Derby-Modus");
+assert.equal(derbyFuer(herren, zweite, jetzt), null, "Mosbach ist kein Derby der Herren 1");
+assert.equal(derbyFuer(herren2, rueckspiel, jetzt), null, "Neckarelz ist kein Derby der Herren 2");
+assert.deepEqual(derbyErinnerung(z, "d1"), { titel: "🔥 Morgen ist Derby der Zweiten! 💛💙", zeile: "Zeit für die Revanche!" });
+assert.equal(derbyErinnerung(z, "h1").zeile, "Ab in die Neckarhalle!");
+assert.equal(derbyLiveTitel(z), "🔴 Das Derby der Zweiten läuft! 💛💙");
+assert.deepEqual(derbyErgebnis(z, "home", 27, 26), { titel: "🏆 DERBYSIEG! 💛💙", zeile: "Revanche geglückt!" });
+
 // Texte
 assert.deepEqual(derbyErinnerung(d, "d4"), { titel: "🔥 Neckar-Derby in 4 Tagen! 💛💙", zeile: "Germanen gegen Piranhas" });
 assert.deepEqual(derbyErinnerung(d, "d1"), { titel: "🔥 Morgen ist Neckar-Derby! 💛💙", zeile: "Germanen gegen Piranhas" });

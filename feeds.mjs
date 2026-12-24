@@ -60,6 +60,19 @@ export const FEEDS = [
     teamMatch: "SV Obrigheim 2",
     deeplink: "https://svohandball.de/mannschaften/herren/#spielplan-herren2",
     resultMinMinutes: 75, // 2 × 30 min
+    derbys: [
+      {
+        // Rückspiel: Sa 23.01.2027 16:00, SVO 2 – TV Mosbach 2, Neckarhalle, direkt vor dem Neckar-Derby (Hinspiel 26:27 verloren).
+        // Der Anker führt auf der Derby-Seite zum Abschnitt der Herren 2 (id in derby-vorlage.html, svo-website).
+        gegner: /Mosbach/i,
+        datum: "2027-01-23",
+        name: "Derby der Zweiten",
+        deeplink: "https://svohandball.de/neckar-derby#derby-der-zweiten",
+        zeile: "Zeit für die Revanche!",
+        zeileH1: "Ab in die Neckarhalle!",
+        sieg: "Revanche geglückt!",
+      },
+    ],
   },
   {
     teamKey: "c1",     // Key bleibt "c1", damit bestehende Abos (team_c1_*) weiter funktionieren
