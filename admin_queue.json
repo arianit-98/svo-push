@@ -36,6 +36,14 @@
       "topic": "all",
       "deeplink": "https://svohandball.de/app/",
       "createdAt": "2026-12-24T20:58:15.244+01:00"
+    },
+    {
+      "id": "admin|2027-01-01T00:00:00.000+01:00|Frohes neues Jahr 2027! 🎉|Die Handballabteilung wünscht euch ein gesundes, glückliches neues Jahr! Wir sehen uns 2027 wieder in der Halle 💙💛",
+      "sendAt": "2027-01-01T00:00:00.000+01:00",
+      "title": "Frohes neues Jahr 2027! 🎉",
+      "body": "Die Handballabteilung wünscht euch ein gesundes, glückliches neues Jahr! Wir sehen uns 2027 wieder in der Halle 💙💛",
+      "topic": "all",
+      "createdAt": "2026-12-31T16:30:15.886+01:00"
     }
   ]
 }
