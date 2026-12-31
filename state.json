@@ -309,7 +309,8 @@
     "live|herren|aDRhfDkzOTA1NDE": true,
     "halbzeit|herren|aDRhfDkzOTA1NDE": true,
     "result|herren|aDRhfDkzOTA1NDE": true,
-    "admin|2026-12-31T18:15:00.000+01:00|Guten Rutsch ins neue Jahr! 🎆|Die Handballabteilung wünscht euch einen guten Rutsch und einen schönen Silvesterabend! Danke für eure Unterstützung in diesem Jahr 💙💛": true
+    "admin|2026-12-31T18:15:00.000+01:00|Guten Rutsch ins neue Jahr! 🎆|Die Handballabteilung wünscht euch einen guten Rutsch und einen schönen Silvesterabend! Danke für eure Unterstützung in diesem Jahr 💙💛": true,
+    "admin|2027-01-01T00:00:00.000+01:00|Frohes neues Jahr 2027! 🎉|Die Handballabteilung wünscht euch ein gesundes, glückliches neues Jahr! Wir sehen uns 2027 wieder in der Halle 💙💛": true
   },
   "events": {
     "aGFuZGJhbGw0YWxsLmJhZGVuLXd1ZXJ0dGVtYmVyZy44NTc4ODAx": {
@@ -1162,7 +1163,7 @@
     }
   },
   "meta": {
-    "lastRun": "2026-12-31T18:15:40.251+01:00",
+    "lastRun": "2027-01-01T00:01:05.287+01:00",
     "resultsSince": "2026-09-21T12:55:30.040+02:00"
   },
   "live": {}
